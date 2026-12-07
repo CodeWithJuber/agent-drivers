@@ -1,0 +1,51 @@
+{
+  "name": "@codewithjuber/agent-drivers",
+  "version": "0.1.0",
+  "description": "Launch vendor coding-agent CLIs (Claude Code, Codex, Gemini CLI) under the user's own login and read their streamed output as one event shape. Zero dependencies.",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "gemini-cli",
+    "coding-agent",
+    "cli",
+    "jsonl",
+    "stream-json",
+    "zero-dependency"
+  ],
+  "type": "module",
+  "exports": {
+    "./table": "./src/drivers/table.js",
+    "./parsers": "./src/drivers/parsers.js",
+    "./launch": "./src/drivers/launch.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/drivers/launch.js",
+    "src/drivers/parsers.js",
+    "src/drivers/table.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/drivers_launch.test.js test/drivers_parsers.test.js test/drivers_table.test.js"
+  },
+  "author": "CodeWithJuber",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CodeWithJuber/agent-drivers.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CodeWithJuber/agent-drivers/issues"
+  },
+  "homepage": "https://github.com/CodeWithJuber/agent-drivers#readme",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "forgekit": {
+    "commit": "9c84c595d226c76a4c2626f4ccfa547061d95ee3",
+    "treeHash": "4d302685b219bf81c0825de8671f80947b89f8081762af040cbf824f7038deff"
+  }
+}
